@@ -1,5 +1,5 @@
 ***
-### I have installed the *"Huawei Solar _PEES package*" but I'm missing values.
+### I have installed the *"Huawei Solar _PEES package*" but I'm missing some values.
 
 ***
 ### How can I clean / purge previously installed sensors included in the *"Huawei Solar PEES package"*?
