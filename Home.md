@@ -28,3 +28,5 @@ Finally go to "Settings > Devices & Services > Entities" and look for sensors ma
 > :exclamation: **Restart Home Assistant and refresh browser. Log in.**
 
 ***
+
+***
