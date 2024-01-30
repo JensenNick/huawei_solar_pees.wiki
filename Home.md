@@ -4,7 +4,9 @@ Please note that the provided custom sensors are based on a setup with two inver
 
 ##  FAQ - Frequently Asked Questions
 
-## How can I clean / purge previously installed sensors included in the *"Huawei Solar PEES package"*?
+***
+
+### How can I clean / purge previously installed sensors included in the *"Huawei Solar PEES package"*?
 Since I have not found any official guideline on how to delete and purge unwanted sensors in Home Assistant, and have found myself struggling with this, I will give you my best advice. This is a bit of a tedious process and maybe you will have to repeat some steps.
 > :bulb: It is important to continuously to Restart Home Assistant and refresh the browser. That means you have to log in several times. Quick restart will not do the job.
 #### Delete
@@ -26,3 +28,5 @@ Finally go to "Settings > Devices & Services > Entities" and look for sensors ma
 > :bulb: You can delete several sensors by ticking the box on the left hand side and choose "Remove Selected".<br>
 
 > :exclamation: **Restart Home Assistant and refresh browser. Log in.**
+
+***
