@@ -2,7 +2,7 @@
 Please note that the provided custom sensors are based on a setup with two inverters and one battery. This is reflected throughout the [README](https://github.com/JensenNick/huawei_solar_pees) and these Wiki Pages.<br />
 <br />
 
-##  FAQ - Frequently Asked Questions
+###  FAQ - Frequently Asked Questions
 
 ***
 
