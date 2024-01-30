@@ -2,9 +2,7 @@
 Please note that the provided custom sensors are based on a setup with two inverters and one battery. This is reflected throughout the [README](https://github.com/JensenNick/huawei_solar_pees) and these Wiki Pages.<br />
 <br />
 
-###  FAQ - Frequently Asked Questions
-
-***
+##  FAQ - Frequently Asked Questions
 
 ### How can I clean / purge previously installed sensors included in the *"Huawei Solar PEES package"*?
 Since I have not found any official guideline on how to delete and purge unwanted sensors in Home Assistant, and have found myself struggling with this, I will give you my best advice. This is a bit of a tedious process and maybe you will have to repeat some steps.
