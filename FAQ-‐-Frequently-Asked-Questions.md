@@ -12,12 +12,13 @@ First step is to deleta all sensors. This means not only the .yaml file where th
 * referances in other `.yaml` files
 * referances in the *"Energy Dashboard"*
 * refarances in *"Lovelace Cards"*
-> :exclamation: **Restart Home Assistant and refres browser. Log in.**
 
 **States**
-Go to "Developer tools > States" and check if you can find any of the sensors you have deleted using the "Filter entities". If you find any redo the previous step.
+Go to "Developer tools > States" and look for the sensors you wish to delete. Use the "Filter entities" to locate them. Click on the "i" and the "cogwheel". If you see the prompt *"This entity is no longer being provided..."* you can safely delete the sensor.
+[Delete Developer States]
+
+**Services**
 In "Developer tools > Services" you can target specific sensors and purge them with the service "Recorder: Purge entities"
-> :exclamation: **Restart Home Assistant and refresh browser. Log in.**
 
 **Statistics**
 Go to "Developer tools > Statistics" and find the sensors highlighted with "Fix issue". Click on "Fix issue" and choose to delete the relevant sensors.
