@@ -8,6 +8,7 @@ Since I have not found any official guideline on how to delete and purge unwante
 * referances in other `.yaml` files
 * referances in the *"Energy Dashboard"*
 * refarances in *"Lovelace Cards"*
+> :exclamation: **Restart Home Assistant and refresh browser. Log in.**
 
 **States:** Go to "Developer tools > States" and search for the sensors you wish to delete. Use the "Filter entities" to locate them. Click on the "i" and the "cogwheel". If you see the prompt *"This entity is no longer being provided..."* you can safely delete the sensor.
 ![Delete Developer States](https://github.com/JensenNick/huawei_solar_pees/blob/main/pictures/pictures_wiki/delete_developer_states.png)
