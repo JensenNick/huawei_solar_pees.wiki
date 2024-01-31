@@ -6,27 +6,24 @@
 Since I have not found any official guideline on how to delete and purge unwanted sensors in Home Assistant, I will try to give you my best advice / approach. This is a bit of a tedious process and maybe you will have to repeat one or more steps.
 > :bulb: It is important to *"Restart Home Assistant"* and refresh the browser. You will have to log in every time you restart and refresh. Quick restart will not do the job.
 
-**Delete**
-First step is to deleta all sensors. This means not only the `huawei_solar_pees.yaml` file, but also any relations / referances to the sensors included in the package fil. This includes,
+**Delete:** First step is to deleta all sensors. This means not only the `huawei_solar_pees.yaml` file, but also any relations / referances to the sensors included in the package fil. This includes,
 * the `huawei_solar_pees.yaml` package file
 * referances in other `.yaml` files
 * referances in the *"Energy Dashboard"*
 * refarances in *"Lovelace Cards"*
 
-**States**
-Go to "Developer tools > States" and search for the sensors you wish to delete. Use the "Filter entities" to locate them. Click on the "i" and the "cogwheel". If you see the prompt *"This entity is no longer being provided..."* you can safely delete the sensor.
+**States:** Go to "Developer tools > States" and search for the sensors you wish to delete. Use the "Filter entities" to locate them. Click on the "i" and the "cogwheel". If you see the prompt *"This entity is no longer being provided..."* you can safely delete the sensor.
 ![Delete Developer States](https://github.com/JensenNick/huawei_solar_pees/blob/main/pictures/pictures_wiki/delete_developer_states.png)
 
-**Services**
-In "Developer tools > Services" you can target specific sensors and purge them with the service "Recorder: Purge entities"
+**Services:** In "Developer tools > Services" you can target specific sensors and purge them with the service "Recorder: Purge entities"
 
-**Statistics**
-Go to "Developer tools > Statistics" and find the sensors highlighted with "Fix issue". Click on "Fix issue" and choose to delete the relevant sensors.
+**Statistics:** Go to "Developer tools > Statistics" and find the sensors highlighted with "Fix issue". Click on "Fix issue" and choose to delete the relevant sensors.
 > :exclamation: **Restart Home Assistant and refresh browser. Log in.**
 
-**Entities**
-Finally go to "Settings > Devices & Services > Entities" and look for sensors marked with the red logo for "Restored". Click on the sensor. Click on the cogwheel and choose "Delete".
+**Entities:** Finally go to "Settings > Devices & Services > Entities" and look for sensors marked with the red logo for "Restored". Click on the sensor. Click on the cogwheel and choose "Delete".
 > :bulb: You can delete several sensors by ticking the box on the left hand side and choose "Remove Selected".<br>
 > :exclamation: **Restart Home Assistant and refresh browser. Log in.**
+
+**Check:** You do not want to start off with "old" sensors, so be sure to check that the sensors have been removed and I prefer to do a *"Reboot"* once I feel confident that all sensors have been removed.
 
 ***
