@@ -1,14 +1,17 @@
 ***
 ### How can I clean / purge previously installed sensors included in the *"Huawei Solar PEES package"*?
 Since I have not found any official guideline on how to delete and purge unwanted sensors in Home Assistant, I will try to give you my best advice / approach. This is a bit of a tedious process and maybe you will have to repeat one or more steps.
-> :bulb: It is important to *"Restart Home Assistant"* and refresh the browser. You will have to log in every time you restart and refresh. Quick restart will not do the job.
+
+**Backup:**
+> :exclamation: **First of all, make a full backup of Home Assistant and download it to your computer!**
 
 **Delete:** First step is to deleta all sensors. This means not only the `huawei_solar_pees.yaml` file, but also any relations / referances to the sensors included in the package fil. This includes,
 * the `huawei_solar_pees.yaml` package file
 * referances in other `.yaml` files
 * referances in the *"Energy Dashboard"*
 * refarances in *"Lovelace Cards"*
-> :exclamation: **Restart Home Assistant and refresh browser. Log in.**
+> :exclamation: **Restart Home Assistant and refresh browser. Log in.**<br>
+> :bulb: It is important to *"Restart Home Assistant"* and refresh the browser. You will have to log in every time you restart and refresh. Quick restart will not do the job.
 
 **States:** Go to "Developer tools > States" and search for the sensors you wish to delete. Use the "Filter entities" to locate them. Click on the "i" and the "cogwheel". If you see the prompt *"This entity is no longer being provided..."* you can safely delete the sensor.
 ![Delete Developer States](https://github.com/JensenNick/huawei_solar_pees/blob/main/pictures/pictures_wiki/delete_developer_states.png)
