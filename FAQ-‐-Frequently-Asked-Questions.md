@@ -1,4 +1,11 @@
 ***
+### Does the *"Huaewi Solaer PEES package"* also work with other price sensors like Nordpool?
+Yes it does. You do need to replace the references to the two input sensors listed below. The `huawei_solar_pees.yaml` package file include these sensors as text in the top of the file for an easy global edit or search/replace. There is no option to save individual changes made to the package file.
+```yaml
+* 'sensor.energi_data_service' (price pr. kWh you pay for purchase/import)
+* 'sensor.energi_data_service_sale' (price pr. kWh you receive for sale/export)
+```
+***
 ### How can I clean / purge previously installed sensors included in the *"Huawei Solar PEES package"*?
 Since I have not found any official guideline on how to delete and purge unwanted sensors in Home Assistant, I will try to give you my best advice / approach. This is a bit of a tedious process and maybe you will have to repeat one or more steps.
 
