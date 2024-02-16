@@ -20,16 +20,16 @@ Since I have not found any official guideline on how to delete and purge unwante
 > :exclamation: **Restart Home Assistant and refresh browser. Log in.**<br>
 > :bulb: It is important to *"Restart Home Assistant"* and refresh the browser. You will have to log in every time you restart and refresh. Quick restart will not do the job.
 
+**Entities:** Go to "Settings > Devices & Services > Entities" and do a search for the sensors you have deleted. look for sensors marked with the red logo for "Restored". Click on the sensor. Click on the cogwheel and choose "Delete".
+> :bulb: You can delete several sensors by ticking the box on the left hand side and choose "Remove Selected".<br>
+> :exclamation: **Restart Home Assistant and refresh browser. Log in.**
+
 **States:** Go to "Developer tools > States" and search for the sensors you wish to delete. Use the "Filter entities" to locate them. Click on the "i" and the "cogwheel". If you see the prompt *"This entity is no longer being provided..."* you can safely delete the sensor.
 ![Delete Developer States](https://github.com/JensenNick/huawei_solar_pees/blob/main/pictures/pictures_wiki/delete_developer_states.png)
 
 **Services:** In "Developer tools > Services" you can target specific sensors and purge them with the service "Recorder: Purge entities"
 
 **Statistics:** Go to "Developer tools > Statistics" and find the sensors highlighted with "Fix issue". Click on "Fix issue" and choose to delete the relevant sensors.
-> :exclamation: **Restart Home Assistant and refresh browser. Log in.**
-
-**Entities:** Finally go to "Settings > Devices & Services > Entities" and look for sensors marked with the red logo for "Restored". Click on the sensor. Click on the cogwheel and choose "Delete".
-> :bulb: You can delete several sensors by ticking the box on the left hand side and choose "Remove Selected".<br>
 > :exclamation: **Restart Home Assistant and refresh browser. Log in.**
 
 **Check:** You do not want to start off with "old" sensors, so be sure to check that the sensors have been removed and I prefer to do a *"Reboot"* once I feel confident that all sensors have been removed.
