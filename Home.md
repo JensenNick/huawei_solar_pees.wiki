@@ -4,4 +4,8 @@ Please note that the provided custom sensors are based on a setup with two inver
 <br>
 > :exclamation: **The Wiki Pages are under revision and are not up to date with release v2.0.0 and later** :exclamation:
 
-## Definitions
+## 2. Flow and Definitions
+
+The diagram below shows the definitions used for the power- and energy flows between the Solar PV, House, Battery, and Grid. These definitions are used in the naming convention of the custom sensors included in the *"Huawei Solar PEES package"*.
+
+
