@@ -3,3 +3,5 @@ Please note that the provided custom sensors are based on a setup with two inver
 <br>
 <br>
 > :exclamation: **The Wiki Pages are under revision and are not up to date with release v2.0.0 and later** :exclamation:
+
+## Definitions
