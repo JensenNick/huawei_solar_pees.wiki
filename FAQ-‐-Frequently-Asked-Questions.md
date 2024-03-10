@@ -12,7 +12,7 @@ Since I have not found any official guideline on how to delete and purge unwante
 **Backup:**
 > :exclamation: **First of all, make a full backup of Home Assistant and download it to your computer!**
 
-**Delete:** Next step is to deleta all sensors. This means not only the `huawei_solar_pees.yaml` file, but also any relations / referances to the sensors included in the package fil. This includes,
+**Delete:** Next step is to deleta all sensors. This means not only the `huawei_solar_pees.yaml` file, but also any relations / referances to the sensors included in the package fil. Delete includes,
 * the `huawei_solar_pees.yaml` package file
 * referances in other `.yaml` files
 * referances in the *"Energy Dashboard"*
