@@ -1,4 +1,4 @@
-## Does the *"Huaewi Solaer PEES package"* also work with other price sensors like Nordpool?
+## Does the *"Huawei Solar PEES package"* also work with other price sensors like Nordpool?
 
 Yes it does. You do need to replace the references to the two input sensors listed below. The `huawei_solar_pees.yaml` package file include these sensors as text in the top of the file for an easy global edit or search/replace. There is no option to save individual changes made to the package file.
 
