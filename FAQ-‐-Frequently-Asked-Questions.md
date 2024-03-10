@@ -18,7 +18,6 @@ Since I have not found any official guideline on how to delete and purge unwante
 * referances in the *"Energy Dashboard"*
 * refarances in *"Lovelace Cards"*
 > :exclamation: **Restart Home Assistant and refresh browser. Log in.**<br>
-> :bulb: It is important to *"Restart Home Assistant"* and refresh the browser. You will have to log in every time you restart and refresh. Quick restart will not do the job.
 
 **Entities:** Go to "Settings > Devices & Services > Entities" and do a search for the sensors you have deleted. look for sensors marked with the red logo for "Restored". Click on the sensor. Click on the cogwheel and choose "Delete".
 > :bulb: You can delete several sensors by ticking the box on the left hand side and choose "Remove Selected".<br>
