@@ -2,7 +2,7 @@
 
 Yes it does. Since the release of version v2, you can add your specific price sensor in the "Input Card". The default price sensor is from Energi Data Service.
 
-## How can I clean / purge previously installed sensors included in the *"Huawei Solar PEES package"*?
+## How do I clean/purge previously installed sensors?
 
 Since I have not found any official guideline on how to delete and purge unwanted sensors in Home Assistant, I will try to give you my best advice / approach. This is a bit of a tedious process and maybe you will have to repeat one or more steps.
 
